@@ -1,0 +1,4 @@
+matplotlib>=3.8
+pandas>=2.0
+tkcalendar>=1.6
+numpy>=1.24
